@@ -7,3 +7,5 @@ Um leikinn: Bílaleikur svipaður og Hill Climb Racing. Eina markmiðið í leik
 Stjórnun: Hægt er að stjóna bílnum með örfunum á desktop og með því að snerta skjáinn hægra megin til að fara áfram og vinstra megin til baka á mobile.
 
 Linkur á leikinn: https://gudmunduroh.github.io/js-leikur
+
+[Upptaka](https://filedrop.fisedush.com/api/download/C7lZs/268)
